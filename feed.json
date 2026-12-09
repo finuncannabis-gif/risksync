@@ -6,6 +6,34 @@
  "description": "Latest additions to CISA's Known Exploited Vulnerabilities catalog, with SSVC urgency.",
  "items": [
   {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-131530",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-131530",
+   "title": "CVE-2026-131530: Cisco Secure Email Gateway exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-12.",
+   "date_published": "2026-12-09T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-142748",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-142748",
+   "title": "CVE-2026-142748: Microsoft .NET Framework exploited in the wild",
+   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-12.",
+   "date_published": "2026-12-09T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-144435",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-144435",
+   "title": "CVE-2026-144435: F5 AI Guardrails and Red Team exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-23.",
+   "date_published": "2026-12-09T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-145717",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-145717",
+   "title": "CVE-2026-145717: F5 BIG-IP APM exploited in the wild",
+   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-12.",
+   "date_published": "2026-12-09T00:00:00Z"
+  },
+  {
    "id": "https://syncrisk.co.uk/cve/CVE-2026-145693",
    "url": "https://syncrisk.co.uk/cve/CVE-2026-145693",
    "title": "CVE-2026-145693: Microsoft Exchange Server exploited in the wild",
@@ -326,34 +354,6 @@
    "title": "CVE-2026-123218: IBM Aspera Faspex exploited in the wild",
    "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-11-12.",
    "date_published": "2026-11-09T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-19868",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-19868",
-   "title": "CVE-2026-19868: SonicWall SonicOS SSLVPN exploited in the wild",
-   "content_text": "Urgency Track (CISA SSVC, typical organisation). CISA due 2026-11-20.",
-   "date_published": "2026-11-06T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2024-27834",
-   "url": "https://syncrisk.co.uk/cve/CVE-2024-27834",
-   "title": "CVE-2024-27834: Apple Multiple Products exploited in the wild",
-   "content_text": "Urgency Track (CISA SSVC, typical organisation). CISA due 2026-11-18.",
-   "date_published": "2026-11-04T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-119977",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-119977",
-   "title": "CVE-2026-119977: WordPress Core exploited in the wild",
-   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-11-06.",
-   "date_published": "2026-11-03T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-111357",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-111357",
-   "title": "CVE-2026-111357: Ivanti Connect Secure exploited in the wild",
-   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-11-02.",
-   "date_published": "2026-10-30T00:00:00Z"
   }
  ]
 }
