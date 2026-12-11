@@ -13,6 +13,13 @@
    "date_published": "2026-12-10T00:00:00Z"
   },
   {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-105519",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-105519",
+   "title": "CVE-2026-105519: Microsoft Windows exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-13.",
+   "date_published": "2026-12-10T00:00:00Z"
+  },
+  {
    "id": "https://syncrisk.co.uk/cve/CVE-2026-136858",
    "url": "https://syncrisk.co.uk/cve/CVE-2026-136858",
    "title": "CVE-2026-136858: JetBrains TeamCity exploited in the wild",
@@ -37,7 +44,7 @@
    "id": "https://syncrisk.co.uk/cve/CVE-2026-142748",
    "url": "https://syncrisk.co.uk/cve/CVE-2026-142748",
    "title": "CVE-2026-142748: Microsoft .NET Framework exploited in the wild",
-   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-12.",
+   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-12. Ransomware use known (CISA).",
    "date_published": "2026-12-09T00:00:00Z"
   },
   {
@@ -346,13 +353,6 @@
    "url": "https://syncrisk.co.uk/cve/CVE-2026-124194",
    "title": "CVE-2026-124194: Microsoft Office exploited in the wild",
    "content_text": "Urgency Track (CISA SSVC, typical organisation). CISA due 2026-11-24.",
-   "date_published": "2026-11-10T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-125350",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-125350",
-   "title": "CVE-2026-125350: Google Chromium exploited in the wild",
-   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-11-24.",
    "date_published": "2026-11-10T00:00:00Z"
   }
  ]

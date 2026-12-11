@@ -924,7 +924,7 @@
 <url><loc>https://syncrisk.co.uk/cve/CVE-2014-0322</loc><lastmod>2022-05-04</lastmod></url>
 <url><loc>https://syncrisk.co.uk/cve/CVE-2026-145717</loc><lastmod>2026-12-09</lastmod></url>
 <url><loc>https://syncrisk.co.uk/cve/CVE-2026-145693</loc><lastmod>2026-12-07</lastmod></url>
-<url><loc>https://syncrisk.co.uk/cve/CVE-2026-87887</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://syncrisk.co.uk/cve/CVE-2026-105519</loc><lastmod>2026-12-10</lastmod></url>
 <url><loc>https://syncrisk.co.uk/cve/CVE-2026-144435</loc><lastmod>2026-12-09</lastmod></url>
 <url><loc>https://syncrisk.co.uk/cve/CVE-2026-131530</loc><lastmod>2026-12-09</lastmod></url>
 <url><loc>https://syncrisk.co.uk/cve/CVE-2023-24955</loc><lastmod>2024-03-26</lastmod></url>
@@ -1052,7 +1052,6 @@
 <url><loc>https://syncrisk.co.uk/cve/CVE-2026-88772</loc><lastmod>2026-09-27</lastmod></url>
 <url><loc>https://syncrisk.co.uk/cve/CVE-2012-0391</loc><lastmod>2022-01-21</lastmod></url>
 <url><loc>https://syncrisk.co.uk/cve/CVE-2026-83548</loc><lastmod>2026-09-02</lastmod></url>
-<url><loc>https://syncrisk.co.uk/cve/CVE-2026-97229</loc><lastmod>2026-10-29</lastmod></url>
 <url><loc>https://syncrisk.co.uk/cve/CVE-2021-42258</loc><lastmod>2021-11-03</lastmod></url>
 <url><loc>https://syncrisk.co.uk/cve/CVE-2023-5631</loc><lastmod>2023-10-26</lastmod></url>
 <url><loc>https://syncrisk.co.uk/cve/CVE-2026-48356</loc><lastmod>2026-10-27</lastmod></url>
@@ -1091,6 +1090,7 @@
 <url><loc>https://syncrisk.co.uk/cve/CVE-2025-20333</loc><lastmod>2025-09-25</lastmod></url>
 <url><loc>https://syncrisk.co.uk/cve/CVE-2010-0738</loc><lastmod>2022-05-25</lastmod></url>
 <url><loc>https://syncrisk.co.uk/cve/CVE-2025-40536</loc><lastmod>2026-02-12</lastmod></url>
+<url><loc>https://syncrisk.co.uk/cve/CVE-2026-97229</loc><lastmod>2026-10-29</lastmod></url>
 <url><loc>https://syncrisk.co.uk/cve/CVE-2021-42278</loc><lastmod>2022-04-11</lastmod></url>
 <url><loc>https://syncrisk.co.uk/cve/CVE-2018-8120</loc><lastmod>2022-03-15</lastmod></url>
 <url><loc>https://syncrisk.co.uk/cve/CVE-2018-0824</loc><lastmod>2024-08-05</lastmod></url>
@@ -1832,6 +1832,7 @@
 <url><loc>https://syncrisk.co.uk/cve/CVE-2002-0367</loc><lastmod>2022-03-03</lastmod></url>
 <url><loc>https://syncrisk.co.uk/cve/CVE-2009-1123</loc><lastmod>2022-03-03</lastmod></url>
 <url><loc>https://syncrisk.co.uk/cve/CVE-2020-1631</loc><lastmod>2022-03-25</lastmod></url>
+<url><loc>https://syncrisk.co.uk/cve/CVE-2026-87887</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://syncrisk.co.uk/cve/CVE-2023-45727</loc><lastmod>2024-12-03</lastmod></url>
 <url><loc>https://syncrisk.co.uk/cve/CVE-2004-1464</loc><lastmod>2023-05-19</lastmod></url>
 <url><loc>https://syncrisk.co.uk/cve/CVE-2013-3993</loc><lastmod>2022-05-25</lastmod></url>
@@ -2057,12 +2058,12 @@
 <url><loc>https://syncrisk.co.uk/cve/CVE-2020-0069</loc><lastmod>2021-11-03</lastmod></url>
 <url><loc>https://syncrisk.co.uk/cve/CVE-2019-8720</loc><lastmod>2022-05-23</lastmod></url>
 <url><loc>https://syncrisk.co.uk/cve/CVE-2024-49035</loc><lastmod>2025-02-25</lastmod></url>
+<url><loc>https://syncrisk.co.uk/cve/CVE-2025-61624</loc><lastmod>2026-10-16</lastmod></url>
 <url><loc>https://syncrisk.co.uk/cve/CVE-2023-4346</loc><lastmod>2026-07-15</lastmod></url>
 <url><loc>https://syncrisk.co.uk/cve/CVE-2024-53150</loc><lastmod>2025-04-09</lastmod></url>
 <url><loc>https://syncrisk.co.uk/cve/CVE-2026-53362</loc><lastmod>2026-08-27</lastmod></url>
 <url><loc>https://syncrisk.co.uk/cve/CVE-2026-84869</loc><lastmod>2026-09-11</lastmod></url>
 <url><loc>https://syncrisk.co.uk/cve/CVE-2026-111793</loc><lastmod>2026-11-10</lastmod></url>
-<url><loc>https://syncrisk.co.uk/cve/CVE-2025-61624</loc><lastmod>2026-10-16</lastmod></url>
 <url><loc>https://syncrisk.co.uk/cve/CVE-2025-59374</loc><lastmod>2025-12-17</lastmod></url>
 <url><loc>https://syncrisk.co.uk/cve/CVE-2026-133311</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://syncrisk.co.uk/cve/CVE-2026-132224</loc><lastmod>2026-11-24</lastmod></url>
