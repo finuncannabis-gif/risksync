@@ -6,6 +6,13 @@
  "description": "Latest additions to CISA's Known Exploited Vulnerabilities catalog, with SSVC urgency.",
  "items": [
   {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-140097",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-140097",
+   "title": "CVE-2026-140097: Vite exploited in the wild",
+   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-14.",
+   "date_published": "2026-12-11T00:00:00Z"
+  },
+  {
    "id": "https://syncrisk.co.uk/cve/CVE-2026-0342",
    "url": "https://syncrisk.co.uk/cve/CVE-2026-0342",
    "title": "CVE-2026-0342: Palo Alto Networks PAN-OS exploited in the wild",
@@ -346,13 +353,6 @@
    "url": "https://syncrisk.co.uk/cve/CVE-2026-116606",
    "title": "CVE-2026-116606: Barracuda Email Security Gateway (ESG) exploited in the wild",
    "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-11-13.",
-   "date_published": "2026-11-10T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-124194",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-124194",
-   "title": "CVE-2026-124194: Microsoft Office exploited in the wild",
-   "content_text": "Urgency Track (CISA SSVC, typical organisation). CISA due 2026-11-24.",
    "date_published": "2026-11-10T00:00:00Z"
   }
  ]
