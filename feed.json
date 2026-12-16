@@ -6,6 +6,20 @@
  "description": "Latest additions to CISA's Known Exploited Vulnerabilities catalog, with SSVC urgency.",
  "items": [
   {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-123903",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-123903",
+   "title": "CVE-2026-123903: Broadcom VMware vCenter Server exploited in the wild",
+   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-18.",
+   "date_published": "2026-12-15T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-142119",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-142119",
+   "title": "CVE-2026-142119: ONLYOFFICE Workspace exploited in the wild",
+   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-18.",
+   "date_published": "2026-12-15T00:00:00Z"
+  },
+  {
    "id": "https://syncrisk.co.uk/cve/CVE-2026-140097",
    "url": "https://syncrisk.co.uk/cve/CVE-2026-140097",
    "title": "CVE-2026-140097: Vite exploited in the wild",
@@ -44,7 +58,7 @@
    "id": "https://syncrisk.co.uk/cve/CVE-2026-131530",
    "url": "https://syncrisk.co.uk/cve/CVE-2026-131530",
    "title": "CVE-2026-131530: Cisco Secure Email Gateway exploited in the wild",
-   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-12.",
+   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-12.",
    "date_published": "2026-12-09T00:00:00Z"
   },
   {
@@ -339,20 +353,6 @@
    "url": "https://syncrisk.co.uk/cve/CVE-2026-111560",
    "title": "CVE-2026-111560: Barracuda Networks Multiple Products exploited in the wild",
    "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-11-13.",
-   "date_published": "2026-11-10T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-111793",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-111793",
-   "title": "CVE-2026-111793: Openwave Messaging Limited Webtop Media Transcoder exploited in the wild",
-   "content_text": "Urgency Track (CISA SSVC, typical organisation). CISA due 2026-11-24.",
-   "date_published": "2026-11-10T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-116606",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-116606",
-   "title": "CVE-2026-116606: Barracuda Email Security Gateway (ESG) exploited in the wild",
-   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-11-13.",
    "date_published": "2026-11-10T00:00:00Z"
   }
  ]
