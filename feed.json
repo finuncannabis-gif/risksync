@@ -6,6 +6,160 @@
  "description": "Latest additions to CISA's Known Exploited Vulnerabilities catalog, with SSVC urgency.",
  "items": [
   {
+   "id": "https://syncrisk.co.uk/cve/CVE-2022-0342",
+   "url": "https://syncrisk.co.uk/cve/CVE-2022-0342",
+   "title": "CVE-2022-0342: Zyxel Multiple Firewalls exploited in the wild",
+   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-19.",
+   "date_published": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2022-26771",
+   "url": "https://syncrisk.co.uk/cve/CVE-2022-26771",
+   "title": "CVE-2022-26771: Apple Multiple Products exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-19.",
+   "date_published": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2022-32793",
+   "url": "https://syncrisk.co.uk/cve/CVE-2022-32793",
+   "title": "CVE-2022-32793: Apple Multiple Products exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-19.",
+   "date_published": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2023-45648",
+   "url": "https://syncrisk.co.uk/cve/CVE-2023-45648",
+   "title": "CVE-2023-45648: Apache Tomcat exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-19.",
+   "date_published": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2024-25608",
+   "url": "https://syncrisk.co.uk/cve/CVE-2024-25608",
+   "title": "CVE-2024-25608: Liferay Portal and DXP exploited in the wild",
+   "content_text": "Urgency Track (CISA SSVC, typical organisation). CISA due 2026-12-30.",
+   "date_published": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2024-3157",
+   "url": "https://syncrisk.co.uk/cve/CVE-2024-3157",
+   "title": "CVE-2024-3157: Google Chromium exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-30.",
+   "date_published": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2024-37152",
+   "url": "https://syncrisk.co.uk/cve/CVE-2024-37152",
+   "title": "CVE-2024-37152: Argo CD exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-19.",
+   "date_published": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2024-38474",
+   "url": "https://syncrisk.co.uk/cve/CVE-2024-38474",
+   "title": "CVE-2024-38474: Apache HTTP Server exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-19.",
+   "date_published": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2025-29927",
+   "url": "https://syncrisk.co.uk/cve/CVE-2025-29927",
+   "title": "CVE-2025-29927: Vercel Next.js exploited in the wild",
+   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-19.",
+   "date_published": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2025-4123",
+   "url": "https://syncrisk.co.uk/cve/CVE-2025-4123",
+   "title": "CVE-2025-4123: Grafana exploited in the wild",
+   "content_text": "Urgency Track (CISA SSVC, typical organisation). CISA due 2026-12-30.",
+   "date_published": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2025-4388",
+   "url": "https://syncrisk.co.uk/cve/CVE-2025-4388",
+   "title": "CVE-2025-4388: Liferay Portal and DXP exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-19.",
+   "date_published": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2025-4576",
+   "url": "https://syncrisk.co.uk/cve/CVE-2025-4576",
+   "title": "CVE-2025-4576: Liferay Portal and DXP exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-19.",
+   "date_published": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2025-46337",
+   "url": "https://syncrisk.co.uk/cve/CVE-2025-46337",
+   "title": "CVE-2025-46337: ADOdb exploited in the wild",
+   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-19.",
+   "date_published": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2025-54249",
+   "url": "https://syncrisk.co.uk/cve/CVE-2025-54249",
+   "title": "CVE-2025-54249: Adobe Experience Manager exploited in the wild",
+   "content_text": "Urgency Track (CISA SSVC, typical organisation). CISA due 2026-12-30.",
+   "date_published": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-120017",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-120017",
+   "title": "CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform exploited in the wild",
+   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-19.",
+   "date_published": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-131524",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-131524",
+   "title": "CVE-2026-131524: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software exploited in the wild",
+   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-19.",
+   "date_published": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-142383",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-142383",
+   "title": "CVE-2026-142383: Fortinet FortiWeb exploited in the wild",
+   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-19.",
+   "date_published": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-145705",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-145705",
+   "title": "CVE-2026-145705: Microsoft Windows exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-19.",
+   "date_published": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-41225",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-41225",
+   "title": "CVE-2026-41225: F5 BIG-IP exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-19.",
+   "date_published": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-58072",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-58072",
+   "title": "CVE-2026-58072: Veeam Service Provider Console exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-19.",
+   "date_published": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-58073",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-58073",
+   "title": "CVE-2026-58073: Veeam Service Provider Console exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-19.",
+   "date_published": "2026-12-16T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-86934",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-86934",
+   "title": "CVE-2026-86934: Claris FileMaker Server exploited in the wild",
+   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-19.",
+   "date_published": "2026-12-16T00:00:00Z"
+  },
+  {
    "id": "https://syncrisk.co.uk/cve/CVE-2026-123903",
    "url": "https://syncrisk.co.uk/cve/CVE-2026-123903",
    "title": "CVE-2026-123903: Broadcom VMware vCenter Server exploited in the wild",
@@ -200,160 +354,6 @@
    "title": "CVE-2026-133275: Mitel MiCollab exploited in the wild",
    "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-11-28.",
    "date_published": "2026-11-25T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-133303",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-133303",
-   "title": "CVE-2026-133303: Mitel MiCollab exploited in the wild",
-   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-11-28.",
-   "date_published": "2026-11-25T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-133311",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-133311",
-   "title": "CVE-2026-133311: Mitel MiCollab exploited in the wild",
-   "content_text": "Urgency Track (CISA SSVC, typical organisation). CISA due 2026-12-09.",
-   "date_published": "2026-11-25T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-133323",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-133323",
-   "title": "CVE-2026-133323: Mitel MiCollab exploited in the wild",
-   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-11-28.",
-   "date_published": "2026-11-25T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-133324",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-133324",
-   "title": "CVE-2026-133324: Mitel MiCollab exploited in the wild",
-   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-11-28.",
-   "date_published": "2026-11-25T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-133469",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-133469",
-   "title": "CVE-2026-133469: Vates Xen Orchestra exploited in the wild",
-   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-11-28.",
-   "date_published": "2026-11-25T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-131914",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-131914",
-   "title": "CVE-2026-131914: Idunno AntiCsrf exploited in the wild",
-   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-11-27.",
-   "date_published": "2026-11-24T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-132165",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-132165",
-   "title": "CVE-2026-132165: Drupal Core exploited in the wild",
-   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-11-27.",
-   "date_published": "2026-11-24T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-132224",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-132224",
-   "title": "CVE-2026-132224: Optimizely Web Experimentation exploited in the wild",
-   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-11-27.",
-   "date_published": "2026-11-24T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-133968",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-133968",
-   "title": "CVE-2026-133968: Project MONAI MONAI Label exploited in the wild",
-   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-11-26.",
-   "date_published": "2026-11-23T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-134624",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-134624",
-   "title": "CVE-2026-134624: N-able MailAssure exploited in the wild",
-   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-11-26.",
-   "date_published": "2026-11-23T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2025-42884",
-   "url": "https://syncrisk.co.uk/cve/CVE-2025-42884",
-   "title": "CVE-2025-42884: SAP NetWeaver exploited in the wild",
-   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-11-23.",
-   "date_published": "2026-11-20T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-123890",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-123890",
-   "title": "CVE-2026-123890: Broadcom VMware vCenter exploited in the wild",
-   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-11-23.",
-   "date_published": "2026-11-20T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-129448",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-129448",
-   "title": "CVE-2026-129448: Apache Roller exploited in the wild",
-   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-11-23.",
-   "date_published": "2026-11-20T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-76466",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-76466",
-   "title": "CVE-2026-76466: Cisco Expressway Series exploited in the wild",
-   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-11-23.",
-   "date_published": "2026-11-20T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2024-10441",
-   "url": "https://syncrisk.co.uk/cve/CVE-2024-10441",
-   "title": "CVE-2024-10441: Synology DiskStation Manager (DSM) exploited in the wild",
-   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-11-21. Ransomware use known (CISA).",
-   "date_published": "2026-11-18T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-40217",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-40217",
-   "title": "CVE-2026-40217: BerriAI LiteLLM exploited in the wild",
-   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-02.",
-   "date_published": "2026-11-18T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-90436",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-90436",
-   "title": "CVE-2026-90436: Apache Axis exploited in the wild",
-   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-11-21.",
-   "date_published": "2026-11-18T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-90817",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-90817",
-   "title": "CVE-2026-90817: Vanderbilt University Research Electronic Data Capture (REDCap) exploited in the wild",
-   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-11-21.",
-   "date_published": "2026-11-18T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-115731",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-115731",
-   "title": "CVE-2026-115731: Perforce Puppet Enterprise exploited in the wild",
-   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-01.",
-   "date_published": "2026-11-17T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-114713",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-114713",
-   "title": "CVE-2026-114713: UnrealIRCd exploited in the wild",
-   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-11-16.",
-   "date_published": "2026-11-13T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-123039",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-123039",
-   "title": "CVE-2026-123039: Check Point Multiple Products exploited in the wild",
-   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-11-16.",
-   "date_published": "2026-11-13T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-111560",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-111560",
-   "title": "CVE-2026-111560: Barracuda Networks Multiple Products exploited in the wild",
-   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-11-13.",
-   "date_published": "2026-11-10T00:00:00Z"
   }
  ]
 }
