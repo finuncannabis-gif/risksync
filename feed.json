@@ -6,6 +6,27 @@
  "description": "Latest additions to CISA's Known Exploited Vulnerabilities catalog, with SSVC urgency.",
  "items": [
   {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-133146",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-133146",
+   "title": "CVE-2026-133146: PingAM exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-20.",
+   "date_published": "2026-12-17T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-151754",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-151754",
+   "title": "CVE-2026-151754: Barracuda Networks Email Security Gateway (ESG) exploited in the wild",
+   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-20.",
+   "date_published": "2026-12-17T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-154269",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-154269",
+   "title": "CVE-2026-154269: Drupal Core exploited in the wild",
+   "content_text": "Urgency Track (CISA SSVC, typical organisation). CISA due 2026-12-20.",
+   "date_published": "2026-12-17T00:00:00Z"
+  },
+  {
    "id": "https://syncrisk.co.uk/cve/CVE-2022-0342",
    "url": "https://syncrisk.co.uk/cve/CVE-2022-0342",
    "title": "CVE-2022-0342: Zyxel Multiple Firewalls exploited in the wild",
@@ -331,27 +352,6 @@
    "id": "https://syncrisk.co.uk/cve/CVE-2023-25915",
    "url": "https://syncrisk.co.uk/cve/CVE-2023-25915",
    "title": "CVE-2023-25915: Danfoss AK-SM 800A Series exploited in the wild",
-   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-11-28.",
-   "date_published": "2026-11-25T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2025-41450",
-   "url": "https://syncrisk.co.uk/cve/CVE-2025-41450",
-   "title": "CVE-2025-41450: Danfoss AK-SM 800A Series exploited in the wild",
-   "content_text": "Urgency Track (CISA SSVC, typical organisation). CISA due 2026-12-09.",
-   "date_published": "2026-11-25T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-103406",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-103406",
-   "title": "CVE-2026-103406: Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router exploited in the wild",
-   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-11-28.",
-   "date_published": "2026-11-25T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-133275",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-133275",
-   "title": "CVE-2026-133275: Mitel MiCollab exploited in the wild",
    "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-11-28.",
    "date_published": "2026-11-25T00:00:00Z"
   }
