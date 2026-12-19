@@ -6,6 +6,76 @@
  "description": "Latest additions to CISA's Known Exploited Vulnerabilities catalog, with SSVC urgency.",
  "items": [
   {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-146857",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-146857",
+   "title": "CVE-2026-146857: Mitel MiCollab exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-21.",
+   "date_published": "2026-12-18T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-146859",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-146859",
+   "title": "CVE-2026-146859: Mitel MiCollab exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-21.",
+   "date_published": "2026-12-18T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-146868",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-146868",
+   "title": "CVE-2026-146868: Mitel MiCollab and MiVoice exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-21.",
+   "date_published": "2026-12-18T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-146879",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-146879",
+   "title": "CVE-2026-146879: Mitel MiCollab exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-21.",
+   "date_published": "2026-12-18T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-146888",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-146888",
+   "title": "CVE-2026-146888: Mitel MiCollab exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-21.",
+   "date_published": "2026-12-18T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-152070",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-152070",
+   "title": "CVE-2026-152070: Acronis Backup exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2027-01-01.",
+   "date_published": "2026-12-18T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-152079",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-152079",
+   "title": "CVE-2026-152079: Acronis Backup exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2027-01-01.",
+   "date_published": "2026-12-18T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-155111",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-155111",
+   "title": "CVE-2026-155111: Mitel MiCollab exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-21.",
+   "date_published": "2026-12-18T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-155112",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-155112",
+   "title": "CVE-2026-155112: Mitel MiCollab exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-21.",
+   "date_published": "2026-12-18T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-155117",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-155117",
+   "title": "CVE-2026-155117: Mitel MiCollab exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-21.",
+   "date_published": "2026-12-18T00:00:00Z"
+  },
+  {
    "id": "https://syncrisk.co.uk/cve/CVE-2026-133146",
    "url": "https://syncrisk.co.uk/cve/CVE-2026-133146",
    "title": "CVE-2026-133146: PingAM exploited in the wild",
@@ -23,7 +93,7 @@
    "id": "https://syncrisk.co.uk/cve/CVE-2026-154269",
    "url": "https://syncrisk.co.uk/cve/CVE-2026-154269",
    "title": "CVE-2026-154269: Drupal Core exploited in the wild",
-   "content_text": "Urgency Track (CISA SSVC, typical organisation). CISA due 2026-12-20.",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-20.",
    "date_published": "2026-12-17T00:00:00Z"
   },
   {
@@ -284,76 +354,6 @@
    "title": "CVE-2026-139934: Microsoft Azure API Management (APIM) exploited in the wild",
    "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-07.",
    "date_published": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-80325",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-80325",
-   "title": "CVE-2026-80325: PingIDM exploited in the wild",
-   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-07.",
-   "date_published": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-80326",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-80326",
-   "title": "CVE-2026-80326: PingIDM exploited in the wild",
-   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-07.",
-   "date_published": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-87887",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-87887",
-   "title": "CVE-2026-87887: Acronis Backup exploited in the wild",
-   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-17.",
-   "date_published": "2026-12-03T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-125160",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-125160",
-   "title": "CVE-2026-125160: TYPO3 CMS exploited in the wild",
-   "content_text": "Urgency Track (CISA SSVC, typical organisation). CISA due 2026-12-14.",
-   "date_published": "2026-11-30T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-61500",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-61500",
-   "title": "CVE-2026-61500: Rejetto HTTP File Server (HFS) exploited in the wild",
-   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-03.",
-   "date_published": "2026-11-30T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-120705",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-120705",
-   "title": "CVE-2026-120705: OSGeo GeoServer exploited in the wild",
-   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-11-30.",
-   "date_published": "2026-11-27T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-129243",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-129243",
-   "title": "CVE-2026-129243: OSGeo GeoServer exploited in the wild",
-   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-11-30.",
-   "date_published": "2026-11-27T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-136716",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-136716",
-   "title": "CVE-2026-136716: Drupal Core exploited in the wild",
-   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-11-30.",
-   "date_published": "2026-11-27T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2023-25914",
-   "url": "https://syncrisk.co.uk/cve/CVE-2023-25914",
-   "title": "CVE-2023-25914: Danfoss AK-SM 800A Series exploited in the wild",
-   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-11-28.",
-   "date_published": "2026-11-25T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2023-25915",
-   "url": "https://syncrisk.co.uk/cve/CVE-2023-25915",
-   "title": "CVE-2023-25915: Danfoss AK-SM 800A Series exploited in the wild",
-   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-11-28.",
-   "date_published": "2026-11-25T00:00:00Z"
   }
  ]
 }
