@@ -6,6 +6,34 @@
  "description": "Latest additions to CISA's Known Exploited Vulnerabilities catalog, with SSVC urgency.",
  "items": [
   {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-125615",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-125615",
+   "title": "CVE-2026-125615: Six Apart Movable Type exploited in the wild",
+   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-26.",
+   "date_published": "2026-12-23T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-144980",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-144980",
+   "title": "CVE-2026-144980: Six Apart Movable Type exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-26.",
+   "date_published": "2026-12-23T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-156441",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-156441",
+   "title": "CVE-2026-156441: Quantum CatDV exploited in the wild",
+   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-26.",
+   "date_published": "2026-12-23T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-156442",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-156442",
+   "title": "CVE-2026-156442: Quantum CatDV exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-26.",
+   "date_published": "2026-12-23T00:00:00Z"
+  },
+  {
    "id": "https://syncrisk.co.uk/cve/CVE-2026-138442",
    "url": "https://syncrisk.co.uk/cve/CVE-2026-138442",
    "title": "CVE-2026-138442: ServiceNow AI Platform exploited in the wild",
@@ -325,34 +353,6 @@
    "url": "https://syncrisk.co.uk/cve/CVE-2026-142748",
    "title": "CVE-2026-142748: Microsoft .NET Framework exploited in the wild",
    "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-12. Ransomware use known (CISA).",
-   "date_published": "2026-12-09T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-144435",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-144435",
-   "title": "CVE-2026-144435: F5 AI Guardrails and Red Team exploited in the wild",
-   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-23.",
-   "date_published": "2026-12-09T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-145717",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-145717",
-   "title": "CVE-2026-145717: F5 BIG-IP APM exploited in the wild",
-   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-12.",
-   "date_published": "2026-12-09T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-23871",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-23871",
-   "title": "CVE-2026-23871: Meta Platforms WhatsApp exploited in the wild",
-   "content_text": "Urgency Track (CISA SSVC, typical organisation). CISA due 2026-12-23.",
-   "date_published": "2026-12-09T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-52910",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-52910",
-   "title": "CVE-2026-52910: Linux Kernel exploited in the wild",
-   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-12.",
    "date_published": "2026-12-09T00:00:00Z"
   }
  ]
