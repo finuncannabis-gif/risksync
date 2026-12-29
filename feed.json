@@ -6,6 +6,27 @@
  "description": "Latest additions to CISA's Known Exploited Vulnerabilities catalog, with SSVC urgency.",
  "items": [
   {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-139968",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-139968",
+   "title": "CVE-2026-139968: Six Apart Movable Type exploited in the wild",
+   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-31.",
+   "date_published": "2026-12-28T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-152654",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-152654",
+   "title": "CVE-2026-152654: SonicWall SMA1000 Appliances exploited in the wild",
+   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-31.",
+   "date_published": "2026-12-28T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-155261",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-155261",
+   "title": "CVE-2026-155261: Rocket Terminal Emulator exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-31.",
+   "date_published": "2026-12-28T00:00:00Z"
+  },
+  {
    "id": "https://syncrisk.co.uk/cve/CVE-2026-125615",
    "url": "https://syncrisk.co.uk/cve/CVE-2026-125615",
    "title": "CVE-2026-125615: Six Apart Movable Type exploited in the wild",
@@ -333,27 +354,6 @@
    "title": "CVE-2026-136858: JetBrains TeamCity exploited in the wild",
    "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-13.",
    "date_published": "2026-12-10T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-147577",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-147577",
-   "title": "CVE-2026-147577: Fortinet FortiAnalyzer and FortiManager exploited in the wild",
-   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-13.",
-   "date_published": "2026-12-10T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-131530",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-131530",
-   "title": "CVE-2026-131530: Cisco Secure Email Gateway exploited in the wild",
-   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-12.",
-   "date_published": "2026-12-09T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-142748",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-142748",
-   "title": "CVE-2026-142748: Microsoft .NET Framework exploited in the wild",
-   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-12. Ransomware use known (CISA).",
-   "date_published": "2026-12-09T00:00:00Z"
   }
  ]
 }
