@@ -6,6 +6,62 @@
  "description": "Latest additions to CISA's Known Exploited Vulnerabilities catalog, with SSVC urgency.",
  "items": [
   {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-107101",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-107101",
+   "title": "CVE-2026-107101: Trellix HX Console exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2027-01-02.",
+   "date_published": "2026-12-30T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-107105",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-107105",
+   "title": "CVE-2026-107105: Trellix HX Console exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2027-01-02.",
+   "date_published": "2026-12-30T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-13403",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-13403",
+   "title": "CVE-2026-13403: Trellix HX Console exploited in the wild",
+   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2027-01-02.",
+   "date_published": "2026-12-30T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-149566",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-149566",
+   "title": "CVE-2026-149566: Broadcom VMware vCenter exploited in the wild",
+   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2027-01-02.",
+   "date_published": "2026-12-30T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-160616",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-160616",
+   "title": "CVE-2026-160616: PaperCut NG/MF exploited in the wild",
+   "content_text": "Urgency Track (CISA SSVC, typical organisation). CISA due 2027-01-13.",
+   "date_published": "2026-12-30T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-160618",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-160618",
+   "title": "CVE-2026-160618: PaperCut NG/MF exploited in the wild",
+   "content_text": "Urgency Track (CISA SSVC, typical organisation). CISA due 2027-01-13.",
+   "date_published": "2026-12-30T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-160619",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-160619",
+   "title": "CVE-2026-160619: PaperCut MF exploited in the wild",
+   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2027-01-02.",
+   "date_published": "2026-12-30T00:00:00Z"
+  },
+  {
+   "id": "https://syncrisk.co.uk/cve/CVE-2026-94182",
+   "url": "https://syncrisk.co.uk/cve/CVE-2026-94182",
+   "title": "CVE-2026-94182: PaperCut NG/MF exploited in the wild",
+   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2027-01-02.",
+   "date_published": "2026-12-30T00:00:00Z"
+  },
+  {
    "id": "https://syncrisk.co.uk/cve/CVE-2020-15175",
    "url": "https://syncrisk.co.uk/cve/CVE-2020-15175",
    "title": "CVE-2020-15175: GLPI exploited in the wild",
@@ -298,62 +354,6 @@
    "title": "CVE-2026-131524: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software exploited in the wild",
    "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-19.",
    "date_published": "2026-12-16T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-142383",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-142383",
-   "title": "CVE-2026-142383: Fortinet FortiWeb exploited in the wild",
-   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-19.",
-   "date_published": "2026-12-16T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-145705",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-145705",
-   "title": "CVE-2026-145705: Microsoft Windows exploited in the wild",
-   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-19.",
-   "date_published": "2026-12-16T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-41225",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-41225",
-   "title": "CVE-2026-41225: F5 BIG-IP exploited in the wild",
-   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-19.",
-   "date_published": "2026-12-16T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-58072",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-58072",
-   "title": "CVE-2026-58072: Veeam Service Provider Console exploited in the wild",
-   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-19.",
-   "date_published": "2026-12-16T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-58073",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-58073",
-   "title": "CVE-2026-58073: Veeam Service Provider Console exploited in the wild",
-   "content_text": "Urgency Attend (CISA SSVC, typical organisation). CISA due 2026-12-19.",
-   "date_published": "2026-12-16T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-86934",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-86934",
-   "title": "CVE-2026-86934: Claris FileMaker Server exploited in the wild",
-   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-19.",
-   "date_published": "2026-12-16T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-123903",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-123903",
-   "title": "CVE-2026-123903: Broadcom VMware vCenter Server exploited in the wild",
-   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-18.",
-   "date_published": "2026-12-15T00:00:00Z"
-  },
-  {
-   "id": "https://syncrisk.co.uk/cve/CVE-2026-142119",
-   "url": "https://syncrisk.co.uk/cve/CVE-2026-142119",
-   "title": "CVE-2026-142119: ONLYOFFICE Workspace exploited in the wild",
-   "content_text": "Urgency Act (CISA SSVC, typical organisation). CISA due 2026-12-18.",
-   "date_published": "2026-12-15T00:00:00Z"
   }
  ]
 }
